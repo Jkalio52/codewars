@@ -39,7 +39,7 @@ function order(words) {
 The refactor, cleaner - using .split(), .sort(), and .join() together.
 */
 function order(words) {
-  // Return immediately if the input is empty 
+  // Return immediately if the input is empty or whitespace-only
   if (!words.trim()) return '';
 
   return words

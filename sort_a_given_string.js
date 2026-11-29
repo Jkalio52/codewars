@@ -36,5 +36,5 @@ function order(words) {
 
 
 /**
-The refactor, cleaner - with using .split(), .sort(), and .join() together.
+The refactor, cleaner - using .split(), .sort(), and .join() together.
 */

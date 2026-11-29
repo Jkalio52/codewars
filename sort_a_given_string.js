@@ -38,3 +38,14 @@ function order(words) {
 /**
 The refactor, cleaner - using .split(), .sort(), and .join() together.
 */
+function order(words) {
+  // 
+  if (!words.trim()) return '';
+
+  return words
+    .split(' ')
+    // Sort words by extracting the single digit inside each word and subtracting them
+    .sort((a, b) => a.match(/\d/) - b.match(/\d/))
+    .join(' ');
+}
+

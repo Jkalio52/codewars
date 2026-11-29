@@ -26,3 +26,15 @@ function order(words) {
   return newArray.join(' ');
 }
 
+
+
+
+
+
+
+
+
+
+/**
+The refactor, cleaner - with using .split(), .sort(), and .join() together.
+*/

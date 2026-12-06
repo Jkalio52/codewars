@@ -7,7 +7,7 @@ Array.prototype.sameStructureAs = function (other) {
     // whether its argument is an array
   if (this.length !== other.length) {
       return false;
-    }
+    } 
   
   for (let i = 0; i < this.length; i++) {
     if (isArray(this[i]) && isArray(other[i])) {

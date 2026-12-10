@@ -8,7 +8,7 @@ Examples of valid inputs:
 1.2.3.4 
 123.45.67.89 
 
-Invalid input examples:
+Invalid input examples: 
 1.2.3
 1.2.3.4.5
 123.456.78.90

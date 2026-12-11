@@ -14,7 +14,7 @@ function humanReadable(seconds) {
     hours = '0' + hours;
   }
 
-  // 2. Calculate Minutes: 60 seconds in a minute
+  // 2. Calculate Minutes: 60 seconds in a minute 
   let minutes = Math.floor(seconds / 60);
   // Remove the minutes from the remaining seconds pool
   seconds -= minutes * 60;

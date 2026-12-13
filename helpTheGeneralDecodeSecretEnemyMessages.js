@@ -18,7 +18,7 @@ device.decode = function (w) {
   for (let y = 0; y < chars.length; y++) {
     let code = '';
     
-    // Create a string of the current character that matches the length of the secret message
+    // Create a string of the current character that matches the length of the secret message 
     // This accounts for ciphers that change based on character position (index)
     for (let x = 0; x < w.length; x++) {
       code += chars[y];

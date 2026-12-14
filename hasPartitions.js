@@ -36,7 +36,7 @@ Points and walls may exist outside of boundary walls. But any partitions formed 
 
 The coordinate (width, height) is a corner of the room, and so is (0, 0).
 
-reading the pictures: origin in the top left corner, x axis going to the right, and y axis going down.
+Reading the pictures: origin in the top left corner, x axis going to the right, and y axis going down.
 
 tests have up to 100 walls
 

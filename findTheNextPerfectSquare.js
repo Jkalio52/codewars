@@ -12,7 +12,7 @@ function findNextSquare(sq) {
     square = Math.sqrt(sq);   // Calculate the root (e.g., if sq is 121, square is 11) 
     nextSquare = square + 1;  // Increment the root (11 becomes 12) 
   } else {
-      return -1; // Early exit if it's not a perfect square
+      return -1; // Early exit if it's not a perfect square 
   }
   
   // Multiply the next root by itself to get the final answer

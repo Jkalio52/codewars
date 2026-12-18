@@ -19,7 +19,7 @@ function XO(str) {
     if (str[i].toLowerCase() === "x") {
       x.push(str[i]); // Store the character 
     } 
-    // Check for 'o', case-insensitive
+    // Check for 'o', case-insensitive 
     else if (str[i].toLowerCase() === "o") {
       o.push(str[i]); // Store the character
     }

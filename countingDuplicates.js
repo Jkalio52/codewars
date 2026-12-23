@@ -42,7 +42,7 @@ function duplicateCount(text) {
 /*
 Alternative Compact Approach -- Using ES6 Sets. 
 
-Because I prefer a shorter, more functional layout, I can utilize the Set object to automatically isolate unique characters.
+Because I prefer a shorter, more functional layout, I can utilize the Set object to automatically isolate unique characters. 
 */
 function duplicateCount(text) {
     const lowerText = text.toLowerCase().split('');

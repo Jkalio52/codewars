@@ -9,7 +9,7 @@ function toCamelCase(str) {
 
   // String.replace() calls the callback for every match found. 
   return str.replace(regExp, function(match) {
-    // 'match' will be strings like "-s" or "_w".
+    // 'match' will be strings like "-s" or "_w". 
     // .charAt(1) picks the letter after the delimiter and uppercases it.
     return match.charAt(1).toUpperCase();
   });

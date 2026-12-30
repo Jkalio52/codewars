@@ -25,7 +25,7 @@ function add(n) {
     return add(n + m);
   };
   
-  // This overrides the default object-to-primitive conversion
+  // This overrides the default object-to-primitive conversion 
   // It allows 'add(1)(2)' to be treated as a number in math operations
   self.valueOf = function() {
     return n;
